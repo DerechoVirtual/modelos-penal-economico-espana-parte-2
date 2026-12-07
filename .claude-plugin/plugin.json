@@ -1,0 +1,25 @@
+{
+  "name": "modelos-penal-economico-espana-parte-2",
+  "version": "1.0.0",
+  "description": "Delitos económicos y de empresa: 23 formularios revisados el 17-11-2026, cada uno convertido en una skill que lo rellena paso a paso (blanqueo, delitos societarios, secretos de empresa, mercado y consumidores, delito contable tributario). Parte 2 de 2: escritos de acusación, escritos de defensa. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "author": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "displayName": "Blanqueo, delitos societarios y penal económico (parte 2 de 2) · España",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
+  "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",
+  "homepage": "https://jurisprudenciator.lexiaipro.org",
+  "termsOfServiceUrl": "https://jurisprudenciator.lexiaipro.org/terminos-y-condiciones",
+  "keywords": [
+    "jurisprudenciator",
+    "legal",
+    "españa",
+    "formularios",
+    "modelos",
+    "delitos-economicos-y-de-empresa"
+  ],
+  "repository": "https://github.com/DerechoVirtual/modelos-penal-economico-espana-parte-2",
+  "documentationUrl": "https://github.com/DerechoVirtual/modelos-penal-economico-espana-parte-2"
+}
